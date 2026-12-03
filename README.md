@@ -1,5 +1,7 @@
-# Dedovina – vikendica sa dušom
+# Predlog sajta · WebGlow Studio
 
-Demo predlog sajta (WebGlow Studio). Sadržaj je primer.
+Ovaj repozitorijum sada samo preusmerava na novi demo:
 
-https://webglowstudio.github.io/Dedovina-vikendica/
+https://webglowstudio.github.io/Jesenji-lug/
+
+Repozitorijum: https://github.com/WebGlowStudio/Jesenji-lug
